@@ -1,0 +1,20 @@
+{
+  "project_name": "Coffee Ads Report",
+  "slug": "coffee-ads-report",
+  "theme": "coffee",
+  "pages": [
+    {
+      "name": "Volcanica Coffee",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&search_type=keyword_unordered&q=Volcanica%20Coffee"
+    },
+    {
+      "name": "Peet's Coffee",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&search_type=keyword_unordered&q=Peet%27s%20Coffee"
+    },
+    {
+      "name": "Plantation Blue",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&is_targeted_country=false&media_type=all&search_type=keyword_unordered&q=Plantation%20Blue%20Coffee"
+    }
+  ]
+}
+
